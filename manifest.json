@@ -3,6 +3,11 @@
     "short_name": "時間管理",
     "start_url": ".",
     "display": "standalone",
+    "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+    "window": {
+        "width": 430,
+        "height": 900
+    },
     "background_color": "#0175C2",
     "theme_color": "#0175C2",
     "description": "A new Flutter project.",
