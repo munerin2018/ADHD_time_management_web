@@ -32,6 +32,10 @@
 
   <title>時間管理アプリ</title>
   <link rel="manifest" href="manifest.json">
+
+  <!-- Googleログイン(GIS)はページ読み込み時に同期で読み込む(改善92)。
+       遅れて読み込むと公式ボタンの初期化が終わらなくなるため。 -->
+  <script src="https://accounts.google.com/gsi/client" async></script>
 </head>
 <body>
   <!--
